@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #0f0b49;
+    font-family: Arial, sans-serif;
+}
+.input-box{
+max-width: 500px;
+margin: 100px auto;
+background-color:white !important;
+display: flex;
+align-items: center;
+width: 90%;
+padding: 10px 10px;
+margin: 300px auto;
+border: white 2px solid;
+border-radius: 5px;
+
+
+}
+
+.input-box input{
+    width: 100%;
+    padding: 10px 0;
+    border: 0;
+    border-radius: 5px;
+    font-size: 24px;
+    outline: 0;
+    color:white;
+    background: transparent;
+}
+
+.input-box img{
+    width: 35px;
+    cursor: pointer;
+    margin-left: 10px;
+}
